@@ -43,15 +43,11 @@ $\small\color{#6b73db}{\textsf{my name is will, or the doctor, mainly varying wi
 
 $\small\color{#6b73db}{\textsf{will is preferred at all times when talking to me.}}$
 
-$\small\color{#6b73db}{\textsf{refrain from calling me wil, i dislike it a lot.}}$
-
-$\small\color{#6b73db}{\textsf{I still respond to kin names even when not presenting as them at the time,}}$
-
-$\small\color{#6b73db}{\textsf{but I do NOT preferred being called them when not presenting as that kin.}}$
+$\small\color{#6b73db}{\textsf{refrain from calling me wil, or william i dislike it a lot.}}$
 
 $\small\color{#6b73db}{\textsf{My pronouns consistantly stay masculine, any feminine terms will be called out, and I will state that I am uncomfortable.}}$
 
-$\small\color{#decda0}{\textsf{My birthday is January 26th, any birthday wishes are appreciated even if I dont celebrate it! :p}}$
+$\small\color{#decda0}{\textsf{da birthday is january 26th, birthday wishes r appreciated even if I dont celebrate it :p}}$
 
 
 
@@ -77,9 +73,9 @@ $\Large\color{#632230}{\textsf{"-One last hope..."}}$
 
 
 
-$\small\color{#6b73db}{\textsf{If you couldn't tell, I am a fictkin and c'link! I represent myself in the characters that I kin, and in some form or way believe I am some, or just heavily relate to others. My kins are not some I chose, but my c'links are.}}$
+$\small\color{#6b73db}{\textsf{im lowk a fictkin ion know most of my kins arent choosen besides coping links,}}$
 
-$\small\color{#6b73db}{\textsf{If you can't tell from my ponies, I quite enjoy britcoms, and sci-fi, and once again represent myself with some characters from the shows!}}$
+$\small\color{#6b73db}{\textsf{If you can't tell from my ponies, I quite enjoy britcoms, and sci-fi, and once again represent myself with some characters from the shows.}}$
 
 $\small\color{#6b73db}{\textsf{due to that being the case, I encourage the lack of doubles interacting with myself, unless stated wise.}}$
 
@@ -175,7 +171,7 @@ $\small\color{#6b73db}{\textsf{-pronouns.cc and strawpage, have a wonderful day/
 
 
 
-
+$\small\color{#6b73db}{\textsf{also somehow i wrote this very like professionally like a year ago and havent changed it but whatevs 11/27/26}}$
 
 
 
