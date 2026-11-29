@@ -157,17 +157,21 @@ $\Large\color{#632230}{\textsf{"there's no point in being grown up if you can't 
 
 
 
-$\small\color{#6b73db}{\textsf{I do tend to have mood swings, but not too often, they tend to be depressive and I distance myself off, I also do have severe anger issues at times but i can manage them at times.}}$
+$\small\color{#6b73db}{\textsf{I do tend to have mood swings, but not too often, they tend to be depressive and I distance myself off,}}$
 
-$\small\color{#6b73db}{\textsf{I also have slight adandonment issues, and I am absolutely petrified to scare people off, or have them leave me, so I tend to be very clingy,}}$
+$\small\color{#6b73db}{\textsf{I also do have severe anger issues at times but i can manage them at times.}}$
+
+$\small\color{#6b73db}{\textsf{I also have slight adandonment issues, and I am absolutely petrified to scare people off,}}$
+
+$\small\color{#6b73db}{\textsf{or have them leave me, so I tend to be very clingy,}}$
 
 $\small\color{#6b73db}{\textsf{specially if I get close to someone.}}$
 
-$\small\color{#6b73db}{\textsf{I am NOT diagnosed, I am hoping to get an evaluation for either adhd or autism within the future.}}$
+$\small\color{#6b73db}{\textsf{I am NOT diagnosed for adhd or autism, I am hoping to get an evaluation for either within the future.}}$
 
-$\small\color{#6b73db}{\textsf{Thank you for taking your time, and spending some time learning about me, boundries, dni, and byi, interests and kins are linked within my-}}$
+$\small\color{#6b73db}{\textsf{Thank you for taking your time, and spending some time learning about me, boundries, dni, and byi, interests and kins are linked}}$
 
-$\small\color{#6b73db}{\textsf{-pronouns.cc and strawpage, have a wonderful day/night.}}$
+$\small\color{#6b73db}{\textsf{within my pronouns.cc and strawpage, have a wonderful day/night.}}$
 
 
 
