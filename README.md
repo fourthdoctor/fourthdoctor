@@ -1,4 +1,4 @@
-# -coolest or nerdiest man you'll ever meet-!,,, || best seen on pc 90% zoom
+# basic info !!
 
 <p align="center">
 
