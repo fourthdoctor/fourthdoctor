@@ -45,9 +45,9 @@ $\small\color{#6b73db}{\textsf{will is preferred at all times when talking to me
 
 $\small\color{#6b73db}{\textsf{refrain from calling me wil, or william i dislike it a lot.}}$
 
-$\small\color{#6b73db}{\textsf{My pronouns consistantly stay masculine, any feminine terms will be called out, and I will state that I am uncomfortable.}}$
+$\small\color{#6b73db}{\textsf{I'm literally just some guy who really likes classic doctor who!!}}$
 
-$\small\color{#decda0}{\textsf{da birthday is january 26th, birthday wishes r appreciated even if I dont celebrate it :p}}$
+$\small\color{#6b73db}{\textsf{My pronouns consistantly stay masculine, any feminine terms will be called out, and I will state that I am uncomfortable.}}$
 
 
 
